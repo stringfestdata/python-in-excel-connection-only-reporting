@@ -21,7 +21,7 @@ Open `python-cells.py` in a text editor. Create a Python cell with **Formulas > 
 1. **Python!A1**: load the queries, join the tables, and calculate profit. Set the output to **Python object**.
 2. **Report!B9**: filter by Region and summarize by Category. Set the output to **Excel values**.
 
-The report fills **B9:E12**, including headers. The starter already formats Revenue and Profit as currency and Margin as a percentage.
+The report fills **B9:E13**, including headers, three categories, and a Total row. Python adds the total revenue and profit before calculating Margin, so the Total margin is total profit divided by total revenue. The starter already formats Revenue and Profit as currency and Margin as a percentage.
 
 ## Try the dropdown
 

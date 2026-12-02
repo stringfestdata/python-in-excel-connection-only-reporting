@@ -15,5 +15,6 @@ selected = data
 if region != "All":
     selected = data[data["Region"] == region]
 report = selected.groupby("Category", as_index=False)[["Revenue", "Profit"]].sum()
+report.loc[len(report)] = ["Total", report["Revenue"].sum(), report["Profit"].sum()]
 report["Margin"] = report["Profit"] / report["Revenue"]
 report
