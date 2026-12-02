@@ -1,0 +1,13 @@
+ProductID,Product,Category
+P01,Desk chair,Furniture
+P02,Standing desk,Furniture
+P03,Bookcase,Furniture
+P04,Desk lamp,Furniture
+P05,Notebook pack,Office Supplies
+P06,Printer paper,Office Supplies
+P07,Pen set,Office Supplies
+P08,Storage box,Office Supplies
+P09,Monitor,Technology
+P10,Keyboard,Technology
+P11,Webcam,Technology
+P12,USB hub,Technology
