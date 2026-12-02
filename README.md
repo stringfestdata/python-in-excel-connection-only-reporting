@@ -12,7 +12,9 @@ Build a small sales report from three Power Query connections, using the pandas 
 
 Use a supported Microsoft 365 version of Excel with Python in Excel available. Open `report-starter.xlsx` and keep the **Python** sheet to the left of **Report**; Python calculations follow worksheet order.
 
-For each CSV, choose **Data > Get Data > From File > From Text/CSV**, select the file, and choose **Transform Data**. Name the queries exactly **Sales**, **Products**, and **Customers**. Check that the first row is used as headers. Set `Date` to Date, `Units` to Whole Number, and `Revenue` and `Cost` to Decimal Number. Keep IDs and the remaining fields as Text.
+For each CSV, choose **Data > Get Data > From File > From Text/CSV**, select the file, and choose **Transform Data**. Name the queries exactly **Sales**, **Products**, and **Customers**. If the preview shows generic names such as `Column1`, choose **Home > Use First Row as Headers** before loading. Verify that Products has `ProductID`, `Product`, and `Category`, and Customers has `CustomerID`, `Customer`, and `Region`.
+
+Set `Date` to Date, `Units` to Whole Number, and `Revenue` and `Cost` to Decimal Number. Keep IDs and the remaining fields as Text.
 
 Choose **Home > Close & Load > Close & Load To**, then **Only Create Connection** for each query. The exercise does not need raw data worksheets or an Excel Data Model.
 
